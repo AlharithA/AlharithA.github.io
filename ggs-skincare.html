@@ -15,9 +15,10 @@
 </head>
 <body class="gold-theme">
 <a class="skip" href="#main">Skip to content</a>
+<aside class="side"><a class="name" href="index.html">Alharith Aburas</a><nav aria-label="Sections"><a class="" href="index.html#work">Projects</a><a class="sub" href="bijous.html">Bijou's Barbershop</a><a class="sub" href="ggs-skincare.html" aria-current="page">GGs Skincare</a><a class="sub" href="fan-dashboard.html">Fan Community Dashboard</a><a class="" href="index.html#experience">Experience</a><a class="" href="index.html#skills">Skills and assets</a><a class="" href="resume.html">Resume</a></nav><div class="foot"><a href="mailto:alharith.aburas1@gmail.com">alharith.aburas1@gmail.com</a></div></aside>
 <header class="nav"><div class="wrap">
 <a class="brand" href="index.html">Alharith Aburas <span>· Portfolio</span></a>
-<nav aria-label="Main"><ul><li><a href="index.html#work" aria-current="page">Work</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#experience">Experience</a></li></ul></nav>
+<nav aria-label="Main"><ul><li><a href="index.html#work" aria-current="page">Projects</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="resume.html">Resume</a></li></ul></nav>
 </div></header>
 <main id="main">
 
@@ -56,7 +57,7 @@
 <p class="eyebrow">Deliverables</p><h2>The work</h2>
 <div class="deliv">
 <figure class="wide"><a class="zoom" href="assets/img/ggs-powerbi.jpg"><img src="assets/img/ggs-powerbi.jpg" alt="GGs Skincare financial dashboard built for Power BI" loading="lazy"></a>
-<figcaption><strong>Financial implications dashboard (Power BI)</strong><span>Budget by line item, monthly revenue by channel, marketing spend and the ATAR demand funnel, with phase and channel filters. All values projected.</span><div class="links"><a href="assets/files/GGs_Financials_Data.xlsx">Download the data model (Excel)</a></div></figcaption></figure>
+<figcaption><strong>Financial implications dashboard (Power BI)</strong><span>Budget by line item, monthly revenue by channel, marketing spend and the ATAR demand funnel, with phase and channel filters. All values projected.</span><div class="links"><a href="assets/files/GGs_Financials_PowerBI.zip">Download the Power BI file</a></div></figcaption></figure>
 <figure><a class="zoom" href="assets/img/ggs-onepager.jpg"><img src="assets/img/ggs-onepager.jpg" alt="GGs Skincare one-page project summary" loading="lazy"></a>
 <figcaption><strong>One-page project summary</strong><span>Research, digital strategy, survey findings, timeline and key numbers on one page.</span><div class="links"><a href="assets/files/GGs_Strategy_Deck.pdf">Strategy deck (PDF)</a></div></figcaption></figure>
 <figure><a class="zoom" href="assets/img/ggs-email.jpg"><img src="assets/img/ggs-email.jpg" alt="Glow Season promo email sample" loading="lazy"></a>
@@ -65,8 +66,6 @@
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
-<p class="eyebrow">Skills used</p>
-<div class="chips"><span>Survey research</span><span>Personas</span><span>SEO and SEM</span><span>Social and influencer strategy</span><span>IMC planning</span><span>Email marketing</span><span>Budgeting</span><span>ATAR forecasting</span><span>Power BI</span><span>Canva</span><span>Teamwork</span></div>
 <p class="note" style="margin-top:28px">Academic team project at Algonquin College. Offers and prices are illustrative.</p>
 <div class="next" style="margin-top:28px"><a href="bijous.html">← Bijou's Barbershop</a><a href="fan-dashboard.html">Next: Fan Community Dashboard →</a></div>
 </div></section>
@@ -76,5 +75,15 @@
 <span>© 2026 Alharith Aburas · Ottawa, ON</span>
 <span><a href="mailto:alharith.aburas1@gmail.com">alharith.aburas1@gmail.com</a></span>
 </div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" aria-label="Close">×</button><img alt=""></div>
+<script>
+{
+const lb=document.getElementById('lb'),im=lb.querySelector('img');
+const close=()=>{lb.classList.remove('open');im.src='';};
+document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=a.querySelector('img');im.src=a.href;im.alt=i?i.alt:'';lb.classList.add('open');lb.querySelector('button').focus();}));
+lb.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+}
+</script>
 </body>
 </html>
