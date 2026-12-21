@@ -209,3 +209,28 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
 .facts dt,.facts dd{color:var(--ink)}
 .p-hero .btn{background:#fff;color:#111;border-color:#fff}
 .p-hero .btn:hover{background:transparent;color:#fff}
+/* plain case-study pages */
+.case{max-width:740px;margin:0 auto;padding:0 24px}
+.case .head{padding:28px 0 8px}
+.case .head h1{font-size:clamp(34px,5vw,52px);margin:18px 0 8px}
+.case .head .sub{color:var(--muted);font-size:16px;margin:0}
+.case .photo{margin:28px 0 8px}
+.case .photo img{width:100%;display:block;border-radius:3px}
+.case .photo figcaption,.case .cap{font-size:13.5px;color:var(--muted);margin-top:8px}
+.case h2{font-size:26px;margin:52px 0 12px}
+.case p{margin:0 0 16px;font-size:17.5px;line-height:1.72}
+.case ul.plain{margin:0 0 16px;padding-left:20px}.case ul.plain li{margin:6px 0;line-height:1.6}
+.case table{width:100%;border-collapse:collapse;margin:8px 0 10px;font-size:16px}
+.case th,.case td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+.case th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.case td.n,.case th.n{text-align:right;font-variant-numeric:tabular-nums}
+.case tr.total td{font-weight:700;border-bottom:2px solid var(--ink)}
+.case .made{display:grid;gap:36px;margin-top:8px}
+.case .made figure{margin:0}
+.case .made a.zoom{display:block;border:1px solid var(--line);cursor:zoom-in}
+.case .made a.zoom img{display:block;width:100%}
+.case .made figcaption{margin-top:10px;font-size:15.5px;line-height:1.6}
+.case .made figcaption b{display:block;font-size:17px}
+.case .fine{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:48px}
+.case .next{margin:28px 0 64px}
+.case .photo.tall img{max-width:520px}
