@@ -234,3 +234,4 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
 .case .fine{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:48px}
 .case .next{margin:28px 0 64px}
 .case .photo.tall img{max-width:520px}
+.resume h3 span a{white-space:nowrap}
